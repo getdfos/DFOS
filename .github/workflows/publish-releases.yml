@@ -1,4 +1,4 @@
-# Publishes one GitHub release per line of releases/ORDER (oldest first), with
+# Publishes one GitHub release per line of releases/ORDER (on the branch release-tags) (oldest first), with
 # releases/<version>.md as its notes. Each tag points at the commit "Release <version>"
 # on the branch release-tags, dated with that build's date. Tags are written v0.3.9 for
 # V.0.3.9: GitHub sorts builds of one day by tag, and reads only that form as a version.
@@ -32,6 +32,8 @@ jobs:
         run: |
           set -eu
           git fetch origin release-tags
+          # the notes live on release-tags, not on main
+          git checkout origin/release-tags -- releases
           if [ "$REPUBLISH" = "yes" ]; then
             while read -r v; do
               [ -n "$v" ] || continue
