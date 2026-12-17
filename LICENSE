@@ -1,0 +1,42 @@
+DFOS licence
+============
+
+Copyright (c) 2026 Damon Flores. All rights reserved (getdfos.com).
+
+DFOS is not open source. It is shared under these terms only. If you do not accept them, do not install or use it.
+
+What you may do
+---------------
+You may install this beta build on an Akai MPC Sample that you own, and use it there for your own music. That is the
+only permission this licence gives.
+
+What you may not do
+-------------------
+Without Damon Flores's written permission you may not:
+- copy, share, upload, mirror or redistribute DFOS or any part of it, changed or unchanged, to anyone or anywhere;
+- sell, rent, lend, or put DFOS or any part of it inside another product or service;
+- change DFOS, build on it, or make anything derived from it;
+- decompile, disassemble, reverse engineer, or otherwise try to recover or reconstruct its source code or its design;
+- use DFOS or any part of it -- its programs, its binaries, its code, its text or its artwork -- as input to, or to
+  train, fine-tune, test, evaluate or build, any machine-learning or artificial-intelligence model, tool or dataset,
+  whether by hand or by any automated means;
+- remove, hide or change any copyright line, this licence, or the notices in NOTICES.txt and the licenses folder.
+
+This covers all of DFOS alike: the programs, the instruments in plugins/, the documents, and everything else in these
+files, as a whole or in any part.
+
+Other people's work
+-------------------
+The parts of DFOS made by others keep their own licences: see NOTICES.txt and the licenses folder. Nothing above
+limits what those licences allow for those parts, and nothing above gives you more than those licences give.
+
+If you break these terms
+------------------------
+Your permission to use DFOS ends at once if you break any term above. Damon Flores keeps every right not granted here.
+
+No warranty
+-----------
+DFOS is a beta and comes with no warranty of any kind. Use it at your own risk, and keep a copy of anything you care
+about. DFOS is not made, endorsed or supported by Akai Professional or inMusic. "MPC" and "Akai" are their trademarks.
+
+Contact: contact@getdfos.com or getdfos.com/contact

@@ -1,0 +1,60 @@
+# Publishes one GitHub release per line of releases/ORDER (oldest first), with
+# releases/<version>.md as its notes. Each tag points at the commit "Release <version>"
+# on the branch release-tags, dated with that build's date. Tags are written v0.3.9 for
+# V.0.3.9: GitHub sorts builds of one day by tag, and reads only that form as a version.
+# Started by hand from the Actions tab. Attaches no files.
+# republish = yes first takes down the releases and tags listed in ORDER, and any release
+# whose build is no longer listed there.
+name: Publish releases
+on:
+  workflow_dispatch:
+    inputs:
+      latest:
+        description: Version to mark Latest
+        default: V.0.4.3
+      republish:
+        description: Take down and publish again the releases in ORDER (yes / no)
+        default: "no"
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Create releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LATEST: ${{ inputs.latest }}
+          REPUBLISH: ${{ inputs.republish }}
+        run: |
+          set -eu
+          git fetch origin release-tags
+          if [ "$REPUBLISH" = "yes" ]; then
+            while read -r v; do
+              [ -n "$v" ] || continue
+              for t in "$v" "v${v#V.}"; do
+                gh release delete "$t" --cleanup-tag --yes || true
+                git push origin ":refs/tags/$t" 2>/dev/null || true
+              done
+            done < releases/ORDER
+            # releases whose build is no longer in ORDER
+            for t in $(gh release list --limit 500 --json tagName --jq '.[].tagName'); do
+              grep -qx "V.${t#v}" releases/ORDER || gh release delete "$t" --cleanup-tag --yes
+            done
+          fi
+          while read -r v; do
+            [ -n "$v" ] || continue
+            tag="v${v#V.}"
+            if gh release view "$tag" >/dev/null 2>&1; then echo "exists: $tag"; continue; fi
+            c=$(git log origin/release-tags --format=%H --grep="^Release $v\$" -n 1)
+            [ -n "$c" ] || { echo "no commit for $v"; exit 1; }
+            git tag -f "$tag" "$c"
+            git push -f origin "refs/tags/$tag"
+            flag=--latest=false
+            [ "$v" = "$LATEST" ] && flag=--latest
+            gh release create "$tag" --verify-tag --title "DFOS $v (beta)" --notes-file "releases/$v.md" $flag
+            sleep 1
+          done < releases/ORDER
