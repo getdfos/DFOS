@@ -2,6 +2,26 @@
 
 What changed in each DFOS build, newest first. Download DFOS from [getdfos.com](https://getdfos.com).
 
+## V.0.4.6 · 17 Dec 2026
+
+- **Finger drumming on the Sample page.** Key Detect no longer holds up the pads. Each sound's key is remembered, and a sound is only listened to once its pad has stayed selected for a moment, so pads played one after another are read at once.
+- **PERFORM BOTH, split screen.** BOTH now shows the sixteen FX pads on the left, as pictures, and the bank's sixteen beats on the right, numbered as the pads lie. B3 on BOTH moves the pads between the two halves ("Pads: beats" / "Pads: FX"); the half they play is marked PADS and framed. With the pads on the beats, a pad queues its beat and K1-K3 are its tempo, switch and level. − / + go round the ends: + after H16 queues A1, − before A1 queues H16, empty beats passed over. BOTH always opens with the pads on FX.
+- **PERFORM without FX and CPU.** The effect count and the CPU figure are gone from PERFORM; the strip on FX and BOTH now names the beats with their bank and pad ("A5 HOOK > A7 BREAK").
+- **TOP LINE: Sequence or Off.** The CPU choice is gone from Settings > Screen > TOP LINE. A settings file that had CPU now shows Sequence.
+- **SAMPLE held + a free track.** With the track overview showing, a pad on a free track's tile asks what the new track should be, as before. A pad on a track in use still just selects the pad.
+
+## V.0.4.5 · 17 Dec 2026
+
+- **Chop keeps cutting past pad 16.** In Manual chop, the cut that fills a bank's last empty pad now shows the next bank ("Bank B: keep cutting"), so a long sample can be cut on into banks B to H without pressing PAD BANK. Playing pad 16 of a bank that is already full still leaves the bank as it is.
+- **A read-only plugin check.** An empty file called dfos-check-plugins in the card's autorun folder makes DFOS write dfos-check-plugins.log beside it at the next start: the system's plugin folders and the plugin files in them, and the files the stock system ships for its Pad FX and its screens (listed, never copied). It only reads and writes nothing but that log. Delete the file afterwards.
+
+## V.0.4.4 · 17 Dec 2026
+
+- **Beats on PERFORM's BOTH view.** − and + queue the beat before or after, each by its own switch, so an effect can be latched and the beat changed on the same screen. Back to the beat playing takes the queue away. The pads stay the effects and the encoder still chooses the FX pad.
+- **LOOP heard at once.** Changing a pad's LOOP (off, forward, ping-pong) while it sounds is heard right away, not at the next hit. A loop turned off plays on to its END and stops there.
+- **Web console Update tab: both zips.** The tab now takes "DFOS V.x.y.z FULL.zip" as well as the zip without the stem models. Stem models already on the card are kept and not copied again. Until now it refused every release zip; this works from this version on, so V.0.4.4 itself goes on the card from a computer.
+- **The USB check reads more.** The read-only USB check (an empty dfos-usb-check file in autorun) now also lists the host mode drivers and the USB port's mode.
+
 ## V.0.4.3 · 16 Dec 2026
 
 - **Time Stretch: source to target tempo.** On a sample's Options, TEMPO > Stretch: Source to Target. K1 is the sample's own tempo, K2 the tempo to reach (the project's when it opens), 1 BPM a step, 0.1 with SHIFT. DO IT makes a new sample on the pad at the same pitch, one undo. Outside 1/4 to 4 times as long, or a result over five minutes, is refused on screen.
