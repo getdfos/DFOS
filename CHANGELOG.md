@@ -2,6 +2,35 @@
 
 What changed in each DFOS build, newest first. Download DFOS from [getdfos.com](https://getdfos.com).
 
+## V.0.4.12 · 18 Dec 2026
+
+- **A loop start you move lands on a zero crossing.** Turning a knob or the encoder on LOOP START now goes on to the next place where the wave crosses zero, so a loop does not click where it starts. It follows Settings > CHOP AT ZERO CROSSING (On as first installed). Loops already set keep their place and sound as before.
+- **The plugin check finishes.** The read-only check (an empty dfos-check-plugins file on the card) now lists the unit's own folders first, skips duplicate and socket files, and reads the plugin libraries last and only a bounded number of them, so the log always reaches its end.
+
+## V.0.4.11 · 18 Dec 2026
+
+- **The Update tab updates DFOS where the card keeps it.** When DFOS runs from a folder other than the card's autorun, the Update tab now installs the new version there. The version before is kept in DFOS-update on the card, and going back works. The card's own start file is left alone.
+
+## V.0.4.10 · 18 Dec 2026
+
+- **The Update tab keeps its answers.** The page cleared its own message a second after it came, so a refusal could not be read. What the unit answers to choosing a zip, installing, going back or restarting now stays until the next try.
+- **The Update tab says where DFOS runs from.** If DFOS runs from a folder it may not update (not the card's autorun, or mods/<name>/autorun), the tab says so with both paths before a zip is sent, instead of after.
+
+## V.0.4.9 · 18 Dec 2026
+
+- **PERFORM BOTH steps banks with − and +.** − and + show the bank before or after (H goes round to A). Beats are queued with the pads after B3 moves them to the beats, as before; pressing the playing beat's pad takes a queued beat away.
+- **Repeat Pressure in Scale mode.** With NOTE REPEAT held in 16 Levels Scale or Chords, the harder you press a pad, the louder its repeated notes play.
+- **Saved and the SHIFT + pad switches are said again.** With MESSAGES on Useful, Quick Save (STOP + pad 16), the quantize switch (SHIFT + pad 10), Count-in, Full Level and Warp say what they did, as with MESSAGES On.
+
+## V.0.4.8 · 18 Dec 2026
+
+- **The Mixer marks the selected strip.** The track, submix, pad or return strip you are on now has a frame in the accent colour from its name down to M and S, in every look and in both Mixer views.
+
+## V.0.4.7 · 17 Dec 2026
+
+- **Updating from the web console always takes a release.** An older version can be installed: the page asks DOWNGRADE or CANCEL (before, every older version was refused). The version already running can be put on again: the page asks OVERWRITE or CANCEL. The release's own start entry is installed with it, as a copy from a computer does, so a card set up by an earlier install no longer refuses. The unit still asks for PUSH before anything is installed.
+- **A console page left open over a restart keeps working.** DFOS makes a new key each time it starts; the page now takes it by itself, so it no longer says it needs Full control when it already has it.
+
 ## V.0.4.6 · 17 Dec 2026
 
 - **Finger drumming on the Sample page.** Key Detect no longer holds up the pads. Each sound's key is remembered, and a sound is only listened to once its pad has stayed selected for a moment, so pads played one after another are read at once.
