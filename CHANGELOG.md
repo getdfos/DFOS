@@ -2,6 +2,42 @@
 
 What changed in each DFOS build, newest first. Download DFOS from [getdfos.com](https://getdfos.com).
 
+## V.0.4.18 · 20 Dec 2026
+
+- **Move notes up and down in pitch.** On the Grid, with notes selected on a Keys or MIDI track, SHIFT + - / + moves them a semitone. All the notes stop together at the ends of the keyboard, and it says so. Drum tracks and nothing selected keep SHIFT + - / + as before (the cursor lane).
+- **MIDI OUT PATCH row.** Put a text file named MIDI Patches.txt on the card's root, one patch a line: name, bank MSB, bank LSB, program (for example Warm Pad, 0, 32, 23; a dash means not sent). On a MIDI track, MIDI OUT > PATCH: the encoder picks a name, PUSH puts its numbers on the track and sends them, and one undo takes it back. Lines starting with # are notes.
+- **PLAY ON LOOPER.** Settings > Performing > PLAY ON LOOPER: Loops (as first installed) starts only the loops from their tops. Loops + sequence also starts the sequence with them when it is stopped.
+
+## V.0.4.17 · 19 Dec 2026
+
+- **SAMPLE held + a pad chooses the track again.** Settings > Pads and Buttons > SAMPLE + PAD HELD: Track (as first installed) means that with SAMPLE held until the track grid shows, a pad chooses that track, and letting go returns with it selected. Pad keeps the V.0.4.2 way: the pad is selected on the current track. A quick SAMPLE + pad selects the pad either way.
+
+## V.0.4.16 · 19 Dec 2026
+
+- **.als export.** Export > Sequence as track stems and Song as track stems now also write a .als file beside the stems: one audio track for each stem, at the project's tempo, each stem as a clip in the first scene. Open it from the Exports folder with the stems beside it. This is the first version: the effects, the pad sounds and the notes are not carried, only the audio.
+
+## V.0.4.15 · 19 Dec 2026
+
+- **Random LFO shapes.** Sample > LFO: SHIFT + K1 now also offers Random (a new value each cycle, held) and Smooth (glides from one value to the next). Sine, Triangle, Square and Saw sound as before.
+- **MIDI REC START.** Settings > Sequencer. Press (as first installed) starts a recording with PLAY. First note: with SEQ RECORD armed and the transport stopped, the first pad or MIDI note starts the recording from the playhead, with no count-in, and is the first event. On the Grid the pads keep step entry.
+- **Big numbers on MIDI OUT.** SHIFT + encoder on PROGRAM and BANK MSB / LSB moves ten at a time.
+
+## V.0.4.14 · 19 Dec 2026
+
+- **The LED meter keeps moving while Resample is the record input.** The panel's LED meter and the meters on Main stopped following the output when the Record input was Resample; they follow it again.
+- **Dotted Note Repeat.** Press the same B button of NOTE REPEAT twice and its rate becomes dotted (1/16D); a third press makes it straight again. Choosing another rate clears the dot. It is saved with the project.
+- **FX ON BEAT CHANGE.** Settings > Performing. Keep (as first installed) lets latched FX play on through a beat change on PERFORM; Per beat keeps each beat's own set as before.
+- **LOOP BUTTON.** Settings > Performing. Pad (as first installed) is the pad's loop as before. Sequence makes LOOP on Main and Grid play the sequence once and stop, or go round again; the LOOP light shows it. One undo.
+- **MUTE TIMING for pad mutes.** A pad muted with MUTE + pad while playing now waits for the MUTE TIMING line like a track mute does; the same pad again takes it back. At Once stays instant.
+- **BARS goes no wider than the sequence.** On the Grid the fader and SHIFT + K3 stop at the sequence's length (2 bars: 2; 3 bars: 4), with the whole travel spread over what is left.
+- **Erase everything.** On the Grid, ERASE + B3 twice within two seconds erases every lane of the whole sequence (the button then reads ALL SEQ). One undo each.
+
+## V.0.4.13 · 19 Dec 2026
+
+- **16 Levels is kept with the project.** Each track's scale, root, shift, mode and chord set are saved with the project and come back when it opens, so they no longer have to be chosen again. 16 LEVELS itself opens Off. Projects saved before open as they did.
+- **STOP stops when you let go.** STOP STOPS (Settings > Pads and Buttons) is On release as first installed, so STOP + a pad opens its page while the music plays on. On press is still there to choose; a setting you already saved is kept.
+- **The new manual.** The manual on the card and in the web console is the restyled, complete one.
+
 ## V.0.4.12 · 18 Dec 2026
 
 - **A loop start you move lands on a zero crossing.** Turning a knob or the encoder on LOOP START now goes on to the next place where the wave crosses zero, so a loop does not click where it starts. It follows Settings > CHOP AT ZERO CROSSING (On as first installed). Loops already set keep their place and sound as before.

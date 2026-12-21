@@ -11,7 +11,7 @@ on:
     inputs:
       latest:
         description: Version to mark Latest
-        default: V.0.4.12
+        default: V.0.4.18
       republish:
         description: Take down and publish again the releases in ORDER (yes / no)
         default: "no"
