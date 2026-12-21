@@ -3,6 +3,7 @@
 # on the branch release-tags, dated with that build's date. Tags are written v0.3.9 for
 # V.0.3.9: GitHub sorts builds of one day by tag, and reads only that form as a version.
 # Started by hand from the Actions tab. Attaches no files.
+# refresh = V.x.y.z takes down and publishes again only that release (its notes changed).
 # republish = yes first takes down the releases and tags listed in ORDER, and any release
 # whose build is no longer listed there.
 name: Publish releases
@@ -12,6 +13,9 @@ on:
       latest:
         description: Version to mark Latest
         default: V.0.5.0
+      refresh:
+        description: One version whose release is taken down and published again with its new notes (e.g. V.0.5.0)
+        default: ""
       republish:
         description: Take down and publish again the releases in ORDER (yes / no)
         default: "no"
@@ -29,11 +33,17 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           LATEST: ${{ inputs.latest }}
           REPUBLISH: ${{ inputs.republish }}
+          REFRESH: ${{ inputs.refresh }}
         run: |
           set -eu
           git fetch origin release-tags
           # the notes live on release-tags, not on main
           git checkout origin/release-tags -- releases
+          if [ -n "$REFRESH" ]; then
+            t="v${REFRESH#V.}"
+            gh release delete "$t" --cleanup-tag --yes || true
+            git push origin ":refs/tags/$t" 2>/dev/null || true
+          fi
           if [ "$REPUBLISH" = "yes" ]; then
             while read -r v; do
               [ -n "$v" ] || continue
