@@ -4,7 +4,7 @@ This is beta software: keep a copy of your projects. DFOS is not made, endorsed 
 
 ## New in V.0.5.0
 
-_Built 23 Dec 2026. Not live yet: a pre-release._
+_Built 23 Dec 2026.._
 
 - **A clearer, safer Projects page.** The line at the top always shows the open project and SAVED or NOT SAVED. B2 SAVE saves it under its own name, and you work on. B1 FILE opens 8 squares, one for each of pads 1 to 8: New, Load, Save, Save As, Copy, Rename, Delete and Export. The line above them names the project the chosen square works on, and those 8 pads are red while it is open. K2 sorts by name or date and K3 sets how loud a preview is. SAVE AS is SHIFT + B1 now, and NEW is in FILE.
 - **A warning before changes are lost.** Loading a project or starting a new one while the open one is not saved now always asks first, over the whole screen: SAVE, DON'T SAVE or CANCEL. SAVE saves and then loads by itself; if the save fails, nothing is loaded. A recording that waits to be kept is asked about too.
@@ -44,4 +44,4 @@ _Built 23 Dec 2026. Not live yet: a pre-release._
 - **Looper start on the next bar is silent.** With LOOPER START set to Next bar, the loops now wait for the bar line without a count-in click.
 - Everything from V.0.4.19 and V.0.4.20 is in: pitch move with 16 LEVELS held and - / +, Pad FX on one track, looper start on the bar, the .als export and the new manual.
 
-This build is not live on getdfos.com yet. This repository holds release notes only: no source code and no downloads. Every build is in [CHANGELOG.md](https://github.com/getdfos/DFOS/blob/main/CHANGELOG.md).
+Download DFOS from **[getdfos.com](https://getdfos.com)**. This repository holds release notes only: no source code and no downloads. Every build is in [CHANGELOG.md](https://github.com/getdfos/DFOS/blob/main/CHANGELOG.md).
