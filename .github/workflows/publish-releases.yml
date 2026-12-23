@@ -3,6 +3,7 @@
 # on the branch release-tags, dated with that build's date. Tags are written v0.3.9 for
 # V.0.3.9: GitHub sorts builds of one day by tag, and reads only that form as a version.
 # Started by hand from the Actions tab. Attaches no files.
+# prerelease = V.x.y.z publishes that build as a pre-release (not live yet); latest stays the live build.
 # refresh = V.x.y.z takes down and publishes again only that release (its notes changed).
 # republish = yes first takes down the releases and tags listed in ORDER, and any release
 # whose build is no longer listed there.
@@ -12,9 +13,12 @@ on:
     inputs:
       latest:
         description: Version to mark Latest
-        default: V.0.5.0
+        default: V.0.4.18
       refresh:
         description: One version whose release is taken down and published again with its new notes (e.g. V.0.5.0)
+        default: ""
+      prerelease:
+        description: Version published as a pre-release (a build that is not live yet), never as Latest
         default: ""
       republish:
         description: Take down and publish again the releases in ORDER (yes / no)
@@ -34,6 +38,7 @@ jobs:
           LATEST: ${{ inputs.latest }}
           REPUBLISH: ${{ inputs.republish }}
           REFRESH: ${{ inputs.refresh }}
+          PRERELEASE: ${{ inputs.prerelease }}
         run: |
           set -eu
           git fetch origin release-tags
@@ -67,6 +72,9 @@ jobs:
             git push -f origin "refs/tags/$tag"
             flag=--latest=false
             [ "$v" = "$LATEST" ] && flag=--latest
+            [ "$v" = "$PRERELEASE" ] && flag="--prerelease --latest=false"
             gh release create "$tag" --verify-tag --title "DFOS $v (beta)" --notes-file "releases/$v.md" $flag
             sleep 1
           done < releases/ORDER
+          # the live build stays Latest
+          gh release edit "v${LATEST#V.}" --latest
