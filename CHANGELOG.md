@@ -2,6 +2,12 @@
 
 What changed in each DFOS build, newest first. Download DFOS from [getdfos.com](https://getdfos.com).
 
+## V.0.5.1 · 24 Dec 2026
+
+- **ERASE + pad while playing, on more pages.** Hold ERASE and a pad while the beat plays and that pad's notes go as the playhead reaches them, now also in List Edit, in the Grid's EVENT mode and on Arrange. One undo brings back everything erased in that hold. While stopped, ERASE + pad does what it did on each page. On Arrange, silencing a track at a step is for while the song is stopped; with SHIFT it also works while playing.
+- **A phone keyboard for names.** SHIFT + B2 on a name page now steps through 3 keyboards: Letters, Grid and Phone. Phone has the keys of a phone on the pads: press a key again for its next letter, and SHIFT + key for its number. Letters stays the keyboard as first installed.
+- **Record Delay Comp.** A plugin that adds delay holds everything you hear back, so what you play along with it was recorded that much late. With Settings > Recording > RECORD DELAY COMP On, that time comes off the start of a take on an audio track, a Sync take and a resample. Off as first installed; keep it Off for gear synced over MIDI.
+
 ## V.0.5.0 · 23 Dec 2026
 
 - **A clearer, safer Projects page.** The line at the top always shows the open project and SAVED or NOT SAVED. B2 SAVE saves it under its own name, and you work on. B1 FILE opens 8 squares, one for each of pads 1 to 8: New, Load, Save, Save As, Copy, Rename, Delete and Export. The line above them names the project the chosen square works on, and those 8 pads are red while it is open. K2 sorts by name or date and K3 sets how loud a preview is. SAVE AS is SHIFT + B1 now, and NEW is in FILE.
