@@ -4,6 +4,8 @@ What changed in each DFOS build, newest first. Download DFOS from [getdfos.com](
 
 ## V.0.5.3 · 24 Dec 2026
 
+**Known issue:** switching off a built-in effect on a pad silences that pad. Leave the effect on or remove it. This is fixed in the next version.
+
 - **Effects switch off and on everywhere.** EQ, COMP, COLOR, STEREO, LIMIT and every other built-in effect can now be bypassed on a pad (each of its 4 slots), on a submix (both slots) and on a return, as they already could on a track and on Main. It is the same switch in each place: MUTE or B3 on the effect's page, B2 on a mastering page, SHIFT + B3 in the Inserts list. The effect keeps its values, 1 undo takes the switch back, and it is saved with the project, silent in exports too, and kept by FX snapshots (returns) and chain templates (returns).
 - **A newly chosen effect is always heard.** When a bypassed effect was taken out of a slot, the slot stayed bypassed and the next effect put there made no sound. An empty slot has no bypass any more.
 - **The Inserts list shows a bypassed plugin.** It says (off) behind the plugin's name, as it does for an effect. A return's plugin has its name in that list too.
