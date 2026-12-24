@@ -2,6 +2,59 @@
 
 What changed in each DFOS build, newest first. Download DFOS from [getdfos.com](https://getdfos.com).
 
+## V.0.5.17 · 24 Dec 2026
+
+- **The DFONIC plugins are in groups.** When you choose a plugin, the list no longer runs from A to Z through all of them. The effects come in the order EQ, COMP, TAPE, LOFI, SPACE, MOD and MSTR, the instruments in the order DRUM, KEYS, ORCH and SYNTH. Each row starts with its group, such as EQ 1073 or COMP 1176.
+- Plugins of other makers come after the groups, under the names they had. Your projects open as before.
+
+## V.0.5.16 · 24 Dec 2026
+
+- **Make your own look.** The web console has a new tab, Looks. Start from Dark, Bento, Spotlight, Stock, LCD or LCD Dark and change its colours: 4 main ones, and 14 more if you want to fine-tune. The page warns you when text would be hard to read.
+- **Try it on the unit first.** With WEB CONSOLE on Full control, Try on the unit shows your colours on the screen of the MPC for 60 seconds. Nothing is saved by it.
+- **Saved on your card.** Your looks are files in the folder DFOS Custom Themes, which DFOS makes for you. On the unit they are in Settings, Screen, LOOK, after the built-in looks, with a * in front of the name. You can copy the files to another card or share them.
+- If a file is deleted or damaged, DFOS goes back to the look it was made from and says so.
+
+## V.0.5.15 · 24 Dec 2026
+
+- **A progress bar for every load and save.** Until now only projects and exports had one. Now samples, kits, keygroups, programs, templates, chains, chord files, slices, MIDI files and the settings file have it too: a box with what is loaded or saved, its name, a bar and a percentage.
+- **Loading:** the box comes when a load takes longer than a moment, so a short sample is still there at once.
+- **Saving:** the box stays until the card has the whole file, so when it is gone you know it is saved. You can play the pads meanwhile. Any button closes the box, and the save goes on.
+- What DFOS saves by itself, such as Auto Save, still does so without a box.
+
+## V.0.5.14 · 24 Dec 2026
+
+- **The shortcut settings are in Settings > Shortcuts.** KNOB FX BUTTON, SHIFT TWICE, SHORTCUT MAP, SHIFT MAP and SHIFT+B3 GOES TO moved there from Pads and Buttons. What you have set stays as it is. The 2 pad maps are behind the first row, EDIT PAD MAPS: press PUSH to change them.
+- **TAP TEMPO BLINK is 1 setting for both button lights.** TAP TEMPO FLASH is gone as a row of its own. With TAP TEMPO BLINK on, the button blinks with the tempo in the Stock lights, and flashes on each beat while the sequence plays in the DFOS lights. If you had either of the 2 on, TAP TEMPO BLINK is on.
+
+## V.0.5.13 · 24 Dec 2026
+
+- **Settings has a Changed list.** It is the first row, above Screen, with the number of settings that are not as first installed. Press PUSH and only those are listed, each with the menu it comes from at the bottom. You change them as anywhere else. A setting you put back stays in the list until you open it again. Settings still opens on Screen, so turn the encoder 1 step left for it.
+- **Hold SHIFT to see what the pads do.** With the new setting SHIFT MAP on (Settings, Pads and Buttons), holding SHIFT by itself shows the job of SHIFT + each pad over the page, after the same time as the STOP map (SHORTCUT MAP; 1 second when that is Off). Let go and it is gone. Press or turn anything else and it does what it always did, without the map. It does not come up on pages where the pads have a job of their own. SHIFT MAP is Off as first installed.
+- **Choose where SHIFT + B3 goes.** The new setting SHIFT+B3 GOES TO (Settings, Pads and Buttons) has Menu, as first installed, and Main. With Main, B3 reads MAIN while you hold SHIFT. On Main itself it still opens the Menu, and so does STOP + pad 1 from anywhere. Pages with their own job on SHIFT + B3 keep it.
+- **SD Card Access with your own plugins on the card.** The fix of V.0.5.12 for "The card is in use and was not let go" could miss what still held the card when the card has a VST2 Plugins folder. That is closed too.
+- **LCD looks: whole words on the pad maps.** In LCD and LCD Dark the SHIFT + pad and STOP + pad maps cut names to HALF.. or COUN.. Now each has a short word that fits.
+
+## V.0.5.12 · 24 Dec 2026
+
+- **SD Card Access no longer says the card is in use.** On firmware 1.4 it could end with "The card is in use and was not let go" when you opened it in the first minutes after a start. DFOS was then still looking after the USB network of the web console and kept a log open on the card. That now ends first. A program of DFOS that still holds the card is closed too, and the log on the card names anything else that does.
+- **Hold SHIFT and B3 says MENU.** SHIFT + B3 opens the Menu on nearly every page, but most pages kept their own word over B3 or showed nothing. Now B3 reads MENU while you hold SHIFT wherever it opens the Menu. Pages where SHIFT + B3 does something else, such as the Grid's DUPLICATE, still name that. No button has a new job.
+- **Chop: hold for a list of pages.** The sound pages of Chop are on SHIFT + B1, B2 and B3, and each press goes to the next one. Keep the button down and its pages come up as a list under it, as on the Sample page: turn the encoder and let go on the one you want. B2 has TUNE, PLAY, GRAIN and CLOUD, B3 FILTER and FLT ENV, B1 AMP ENV, and CHOP at the end of each goes back. A short press works as before.
+- **SETNGS in the LCD looks.** LCD and LCD Dark now shorten Settings to SETNGS, not SETUP.
+
+## V.0.5.11 · 24 Dec 2026
+
+- **Main's tags no longer look like a button.** NEXT 03, RPT 1/16 and the other small tags between B1 and B3 on the Main screen are plain, dimmer words with a dot in front. They used to be in a box, as B1 and B3 are in many looks. What they say and where they are has not changed.
+- **One short name for each page in the LCD looks.** LCD and LCD Dark shorten the name of a page where it does not fit. That is now the same word everywhere: Projects was PROJCT on the Menu and PROJS elsewhere, and is PROJS on both, and Next Seq is NEXT. The shortcut maps show whole short names such as POOL, RECORD and TIMING where names were cut with 2 dots.
+
+## V.0.5.10 · 24 Dec 2026
+
+- **PROGRAM: a whole kit on one page.** The 16 pads of the bank stand beside the values of the pad you touch, so you can go from pad to pad and set them without leaving the page. B1 SOUND has level, pan and tune, B2 LAYERS the velocity range, level and tune of each layer, and B3 MIX the sends, the output and the mute group. Hold SHIFT for the other values. PUSH opens the pad on the Sample page, from MIX its effects, and on an empty pad the Browser.
+- **PROGRAM is on the Menu.** On a new installation it has the square of pad 6, where Projects was. Projects opens with SHIFT + pad 16 as before, and Menu > CUSTOMIZE can put it on a square. When you update, your Menu stays as it is: add PROGRAM with CUSTOMIZE, or press RESET there twice for the new 16 squares.
+
+## V.0.5.9 · 24 Dec 2026
+
+- **Export to Ableton Live.** The Export page has an 8th tile. It writes your whole project as a Live Set: every track is a track, and every sequence with notes is a scene with a clip for each track that plays in it. The clips loop at the length of their sequence, and a sequence with its own tempo gives its scene that tempo. PUSH opens a small sheet first. TRACKS chooses audio clips, MIDI clips or both, LEVEL+PAN leaves your levels and pans in the sound or takes them out, and TAIL sets how long reverbs and delays ring on. You get a folder in Exports with the .als and its sound files: copy the whole folder to your computer. The MIDI tracks have no instrument yet. The other 7 exports work as before.
+
 ## V.0.5.8 · 24 Dec 2026
 
 - **MIDI clips in the .als export.** Export > Sequence as track stems and Song as track stems now also put your notes in the .als: a MIDI track for every track with notes, after the audio tracks, with its notes as a clip in the first scene. They lie where the stems play them, with swing, ratchets, trig conditions, chance and tempo changes worked in. Pad A01 is C1 (note 36). The MIDI tracks have no instrument yet, so you hear only the stems until you add one. Audio tracks stay audio, and effects and pad sounds are not in it.
