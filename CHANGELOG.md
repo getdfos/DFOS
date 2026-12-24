@@ -2,6 +2,14 @@
 
 What changed in each DFOS build, newest first. Download DFOS from [getdfos.com](https://getdfos.com).
 
+## V.0.5.8 · 24 Dec 2026
+
+- **MIDI clips in the .als export.** Export > Sequence as track stems and Song as track stems now also put your notes in the .als: a MIDI track for every track with notes, after the audio tracks, with its notes as a clip in the first scene. They lie where the stems play them, with swing, ratchets, trig conditions, chance and tempo changes worked in. Pad A01 is C1 (note 36). The MIDI tracks have no instrument yet, so you hear only the stems until you add one. Audio tracks stay audio, and effects and pad sounds are not in it.
+
+## V.0.5.7 · 24 Dec 2026
+
+- **A region's BPM from its beats.** On the sample's Options, TEMPO > Stretch: Source to Target, K3 is now BEATS. Set how many beats the region has and SOURCE BPM shows its tempo, to 2 decimals: a region of 10.973 seconds with 16 beats is 87.49 BPM. It is kept as the sample's own tempo and changes no audio.
+
 ## V.0.5.6 · 24 Dec 2026
 
 - **MENU on the Mixer.** With SHIFT held, B3 on the Mixer's track and return views and on the Pad Mixer now reads MENU, which is what it opens. It read ALL. On SUB 1-8 it stays SWAP A/B.
