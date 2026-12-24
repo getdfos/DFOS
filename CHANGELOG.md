@@ -2,6 +2,18 @@
 
 What changed in each DFOS build, newest first. Download DFOS from [getdfos.com](https://getdfos.com).
 
+## V.0.5.5 · 24 Dec 2026
+
+- **FULL SCREEN on the mirror page.** The unit's screen on a phone, tablet or computer (http://192.168.155.1:8322) has a FULL SCREEN button that hides the browser's bars. It shows for 8 seconds when the page opens, and it is always in the drawer at the right edge, where a second press leaves full screen. On an iPhone or iPad, add the page to the Home Screen instead (Share, Add to Home Screen): it opens without the bars from there.
+- **A and B for every submix.** Each of the 8 submixes can hold 2 states to compare: its level, balance and both insert slots, effects and plugins with their values and their on or off. On the Mixer's SUB 1-8 view, SHIFT + B3 (SWAP A/B) puts the other state in play. The first press makes B as a copy of A, so nothing changes until you work on it. A badge on the strip shows which one you hear: an outlined A or a solid B. Mute is not part of it. A swap is 1 undo step, and both states are saved with the project; an export plays the one in play.
+
+## V.0.5.4 · 24 Dec 2026
+
+- **Plugins on submixes.** Each of the 8 submixes takes a plugin in both of its insert slots: PUSH on a slot in the Inserts list, then PLUGIN. A submix's plugin has its own values, mix, bypass, recorded moves and undo, moves to the other slot with SHIFT + encoder, and is saved with the project and heard in exports and stems. SHIFT + PUSH on a submix's strip in the Mixer opens it.
+- **PLUGIN in a return's list.** A return's plugin can now be chosen and cleared in its Inserts list too, as on every other channel. SHIFT + PUSH on its strip still opens it.
+- **Every plugin plays in time.** A plugin makes sound a little later (about 9 ms or more). With PLUGIN DELAY COMP on, pads, submixes and returns with a plugin are now lined up with everything else, as tracks were; until now a pad's or a return's plugin was heard late. Projects without plugins on a pad or a return sound the same as before.
+- **A pad with its effect switched off plays again.** In V.0.5.3, switching off the only effect of a pad, or all of its effects, made the pad silent, in exports too. It now plays dry, as it should, and switching the effect on again brings it back.
+
 ## V.0.5.3 · 24 Dec 2026
 
 **Known issue:** switching off a built-in effect on a pad silences that pad. Leave the effect on or remove it. This is fixed in the next version.
