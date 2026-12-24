@@ -2,6 +2,11 @@
 
 What changed in each DFOS build, newest first. Download DFOS from [getdfos.com](https://getdfos.com).
 
+## V.0.5.6 · 24 Dec 2026
+
+- **MENU on the Mixer.** With SHIFT held, B3 on the Mixer's track and return views and on the Pad Mixer now reads MENU, which is what it opens. It read ALL. On SUB 1-8 it stays SWAP A/B.
+- **The install guide and README are up to date.** They say what holds for firmware 1.4.0.8: the 16 USB channels are on from the start when a computer is connected.
+
 ## V.0.5.5 · 24 Dec 2026
 
 - **FULL SCREEN on the mirror page.** The unit's screen on a phone, tablet or computer (http://192.168.155.1:8322) has a FULL SCREEN button that hides the browser's bars. It shows for 8 seconds when the page opens, and it is always in the drawer at the right edge, where a second press leaves full screen. On an iPhone or iPad, add the page to the Home Screen instead (Share, Add to Home Screen): it opens without the bars from there.
