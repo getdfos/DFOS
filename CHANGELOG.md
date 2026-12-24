@@ -2,6 +2,17 @@
 
 What changed in each DFOS build, newest first. Download DFOS from [getdfos.com](https://getdfos.com).
 
+## V.0.5.3 · 24 Dec 2026
+
+- **Effects switch off and on everywhere.** EQ, COMP, COLOR, STEREO, LIMIT and every other built-in effect can now be bypassed on a pad (each of its 4 slots), on a submix (both slots) and on a return, as they already could on a track and on Main. It is the same switch in each place: MUTE or B3 on the effect's page, B2 on a mastering page, SHIFT + B3 in the Inserts list. The effect keeps its values, 1 undo takes the switch back, and it is saved with the project, silent in exports too, and kept by FX snapshots (returns) and chain templates (returns).
+- **A newly chosen effect is always heard.** When a bypassed effect was taken out of a slot, the slot stayed bypassed and the next effect put there made no sound. An empty slot has no bypass any more.
+- **The Inserts list shows a bypassed plugin.** It says (off) behind the plugin's name, as it does for an effect. A return's plugin has its name in that list too.
+
+## V.0.5.2 · 24 Dec 2026
+
+- **A plugin in every Main slot.** Each of Main's 8 insert slots can hold a plugin of its own now, in any order with the built-in effects. Before, Main had 1 plugin in all, and choosing PLUGIN on another slot moved it there. Each has its own values, recorded moves, bypass and undo, and all of them are in exports and chain templates. The limit of 8 plugins running at once in the whole project stays. Projects from before sound the same.
+- **Punched-in audio lands where you played it.** A take recorded onto an audio track while the sequence was already playing could sit a little early on the timeline. DFOS now marks the exact place of the playhead at the first moment of sound it records, and puts the take there.
+
 ## V.0.5.1 · 24 Dec 2026
 
 - **ERASE + pad while playing, on more pages.** Hold ERASE and a pad while the beat plays and that pad's notes go as the playhead reaches them, now also in List Edit, in the Grid's EVENT mode and on Arrange. One undo brings back everything erased in that hold. While stopped, ERASE + pad does what it did on each page. On Arrange, silencing a track at a step is for while the song is stopped; with SHIFT it also works while playing.
