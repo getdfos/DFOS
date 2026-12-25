@@ -2,6 +2,23 @@
 
 What changed in each DFOS build, newest first. Download DFOS from [getdfos.com](https://getdfos.com).
 
+## V.0.5.20 · 25 Dec 2026
+
+- **The insert effect groups hold the built-in effects only again.** The DFONIC plugins are no longer between them. You find all plugins behind the row Plugin, in the order of their groups: EQ, COMP, TAPE, LOFI, SPACE, MOD and MSTR.
+- A plugin you chose from a group stays in its slot and sounds as before.
+
+## V.0.5.19 · 25 Dec 2026
+
+- **Bounce to Audio takes the selected track only.** Other tracks that were not muted, such as the track you bounced before, could be in the new bounce, and a muted track gave silence. The same is fixed for a bounce from Arrange.
+- **Plugins sound in a bounce as they do when you play them.** A bounce now waits until a plugin has loaded its sounds. DFONIC SFZ gave its built-in tone instead of the instrument you had loaded. Exports get the same fix.
+- A bounce and an export use a plugin as it is now, also when you have not saved the project yet.
+- A bounce shows a progress bar.
+
+## V.0.5.18 · 24 Dec 2026
+
+- **DFONIC plugins in the insert effect groups.** Press PUSH on an insert slot and open a group: the DFONIC plugins are between the built-in effects, marked PLUG. The equalizers are in Filters + EQ, the compressors in Dynamics, tape and lo-fi in Drive + Lo-fi, reverbs and echoes in Delays + Reverb. PUSH puts the plugin straight in the slot. It works on tracks, pads, submixes, returns and Main.
+- Plugins of other makers stay behind the row Plugin. A group you have hidden in Settings stays hidden.
+
 ## V.0.5.17 · 24 Dec 2026
 
 - **The DFONIC plugins are in groups.** When you choose a plugin, the list no longer runs from A to Z through all of them. The effects come in the order EQ, COMP, TAPE, LOFI, SPACE, MOD and MSTR, the instruments in the order DRUM, KEYS, ORCH and SYNTH. Each row starts with its group, such as EQ 1073 or COMP 1176.
