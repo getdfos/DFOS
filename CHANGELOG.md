@@ -2,6 +2,20 @@
 
 What changed in each DFOS build, newest first. Download DFOS from [getdfos.com](https://getdfos.com).
 
+## V.0.6.2 · 2 Jan 2027
+
+- **SEND TO MPC puts the kit on your pads.** A kit made on bank C lands on bank C of the track you are on, with its layers, levels and choke groups. Kits with several banks land on the same banks, and all other banks stay as they are.
+- **It asks before sounds are replaced.** The window says which bank and track, and how many sounds are there now. REPLACE changes the whole bank, CANCEL changes nothing. Your notes stay, and 1 UNDO brings the old pads back.
+- **The kit is on the SD card too.** You find it in the folder Programs, so you can load it into other projects. EXPORT can still put a kit only on the card.
+- **Send again as often as you like.** Sounds that did not change are not loaded into your project a second time.
+
+## V.0.6.1 · 2 Jan 2027
+
+- **SEND TO MPC in the Kit Maker.** A button next to EXPORT in the web console puts your kit on the SD card over USB, and a window shows how far it is. Then open the Browser on the unit, folder Programs, and press PUSH on the kit.
+- **A kit with the same name.** The Kit Maker asks: REPLACE, KEEP BOTH or CANCEL. Before, it only refused.
+- **Only whole kits on the card.** A kit shows in the Browser when all of its sounds have arrived. If you cancel, or the cable comes loose, nothing of it stays and your older kit is as it was.
+- **The Browser shows a new kit at once.** When the folder Programs is open on the unit, a kit you send appears in the list right away.
+
 ## V.0.6.0 · 1 Jan 2027
 
 - **5 [MASTER] effects for the whole mix.** EQ, COMP, COLOR, STEREO and LIMIT, by DFONIC, each with 8 presets and a live display. New projects have them on Main, switched off. Your older projects keep their own effects and their sound.
