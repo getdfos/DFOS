@@ -2,6 +2,13 @@
 
 What changed in each DFOS build, newest first. Download DFOS from [getdfos.com](https://getdfos.com).
 
+## V.0.6.4 · 2 Jan 2027
+
+- **Pad colours by name.** Settings > Pads and Buttons > PAD COLOURS, By name, colours your pads by the name of the sample: kicks orange, snares and claps yellow, hats and cymbals cyan, toms and percussion teal, bass blue, vocals pink, FX violet. A colour you chose yourself always stays. By hand, the start setting, leaves every pad as it was.
+- **The pad's colour is on SAMPLE's MIX tab.** A line above K3 shows the colour of the pad and how to change it: SHIFT + K3.
+- **Plain effect pages, if you like.** Settings > Screen > EFFECT PAGES, Plain, shows the insert and [MASTER] effects without their faceplate. Faceplate stays the start setting.
+- **The manual has a part about programs on several tracks.** Look for Use programs on different tracks.
+
 ## V.0.6.3 · 2 Jan 2027
 
 - **Recorded moves now show themselves.** When you move a fader or knob while the sequence records, DFOS says Recorded with the new value, or Move recorded. Before, it was easy to record a level change without knowing it, and the pads then went louder and softer on playback.
