@@ -2,6 +2,14 @@
 
 What changed in each DFOS build, newest first. Download DFOS from [getdfos.com](https://getdfos.com).
 
+## V.0.6.3 · 2 Jan 2027
+
+- **Recorded moves now show themselves.** When you move a fader or knob while the sequence records, DFOS says Recorded with the new value, or Move recorded. Before, it was easy to record a level change without knowing it, and the pads then went louder and softer on playback.
+- **STOP counts the moves too.** After a take you read, for example, Kept 7 notes, 67 moves.
+- **Main shows where moves are.** 67 MOVES at the top means the current track has recorded moves in this sequence. T2 MOVES means they are on track 2. This takes the place of AUTO.
+- **Remove only the moves.** Press ERASE on Main with the track in focus, then B2 MOVES ONLY. Your notes stay. 1 UNDO brings the moves back.
+- **Bright pads.** The pads light at full strength instead of dimmed. A pad you press or that plays turns white, a muted pad is red. Settings > Pads and Buttons > PAD BRIGHTNESS, Dim, brings the old light back.
+
 ## V.0.6.2 · 2 Jan 2027
 
 - **SEND TO MPC puts the kit on your pads.** A kit made on bank C lands on bank C of the track you are on, with its layers, levels and choke groups. Kits with several banks land on the same banks, and all other banks stay as they are.
